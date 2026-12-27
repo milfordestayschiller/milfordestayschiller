@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Milford Estay Schiller — AI Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1b2a"/>
+      <stop offset="0.55" stop-color="#1b263b"/>
+      <stop offset="1" stop-color="#274156"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#64ffda"/>
+      <stop offset="1" stop-color="#4cc9f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <text x="60" y="270" font-family="Menlo, Consolas, monospace" font-size="150" fill="#ffffff" opacity="0.06" font-weight="bold">&lt;/&gt;</text>
+  <circle cx="1090" cy="70" r="120" fill="#64ffda" opacity="0.05"/>
+  <circle cx="1010" cy="230" r="70" fill="#4cc9f0" opacity="0.07"/>
+  <text x="70" y="95" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#64ffda" letter-spacing="6">HELLO, I AM</text>
+  <text x="70" y="155" font-family="Arial, Helvetica, sans-serif" font-size="52" fill="#ffffff" font-weight="bold">MILFORD ESTAY SCHILLER</text>
+  <text x="70" y="205" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#e0e6ed">AI Full-Stack Developer  |  Founder of elchatcam.com</text>
+  <rect x="70" y="228" width="86" height="26" rx="13" fill="none" stroke="url(#accent)" stroke-width="1.5"/>
+  <text x="82" y="246" font-family="Consolas, Menlo, monospace" font-size="14" fill="#64ffda">Go</text>
+  <rect x="168" y="228" width="86" height="26" rx="13" fill="none" stroke="url(#accent)" stroke-width="1.5"/>
+  <text x="177" y="246" font-family="Consolas, Menlo, monospace" font-size="14" fill="#64ffda">React</text>
+  <rect x="266" y="228" width="86" height="26" rx="13" fill="none" stroke="url(#accent)" stroke-width="1.5"/>
+  <text x="274" y="246" font-family="Consolas, Menlo, monospace" font-size="14" fill="#64ffda">Vue</text>
+  <rect x="364" y="228" width="94" height="26" rx="13" fill="none" stroke="url(#accent)" stroke-width="1.5"/>
+  <text x="373" y="246" font-family="Consolas, Menlo, monospace" font-size="14" fill="#64ffda">Docker</text>
+  <rect x="470" y="228" width="104" height="26" rx="13" fill="none" stroke="url(#accent)" stroke-width="1.5"/>
+  <text x="478" y="246" font-family="Consolas, Menlo, monospace" font-size="14" fill="#64ffda">WebRTC</text>
+  <rect x="586" y="228" width="94" height="26" rx="13" fill="none" stroke="url(#accent)" stroke-width="1.5"/>
+  <text x="595" y="246" font-family="Consolas, Menlo, monospace" font-size="14" fill="#64ffda">Node</text>
+</svg>
